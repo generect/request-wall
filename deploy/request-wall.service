@@ -1,0 +1,28 @@
+[Unit]
+Description=Request Wall: team matching for the Agentic Hackathon, 27.11.2026 (GTM-852)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=andrii
+Group=andrii
+WorkingDirectory=/srv/request-wall/app
+ExecStart=/usr/bin/node /srv/request-wall/app/server.js
+Environment=RW_PORT=9296
+Environment=RW_BASE=/wall
+Environment=RW_SECURE=1
+Environment=RW_DATA=/srv/request-wall/data
+Environment=RW_EXPIRES=2026-12-04T00:00:00+01:00
+Restart=always
+RestartSec=1
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/request-wall/data
+PrivateTmp=true
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

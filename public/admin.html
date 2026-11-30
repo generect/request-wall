@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Request Wall: host</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="brand">Request Wall · host</span><span class="nav"><a href="./" target="_blank" rel="noopener">Phone page</a><a href="screen" target="_blank" rel="noopener">Big screen</a></span></div>
+  <p class="err" id="err" hidden></p>
+  <p class="warn" id="demo" hidden>Rehearsal builders are on the wall. Remove them before the real event.</p>
+
+  <section>
+    <h2>Run the room</h2>
+    <div class="now" id="now"></div>
+    <div class="acts" id="acts"></div>
+    <div class="line">
+      <label>Or start at a clock time, Berlin <input type="time" id="at"></label>
+      <button type="button" class="b" id="schedule">Schedule</button>
+      <span class="muted" id="atnote"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Numbers</h2>
+    <div class="nums" id="nums"></div>
+    <div class="muted" id="funnel"></div>
+  </section>
+
+  <section>
+    <h2>Teams <span class="muted" id="teamcount"></span></h2>
+    <div class="scroll"><table id="teams"></table></div>
+  </section>
+
+  <section>
+    <h2>People <span class="muted" id="peoplecount"></span></h2>
+    <div class="line"><label><input type="checkbox" id="onlyloose"> Only people without a team</label></div>
+    <div class="scroll"><table id="people"></table></div>
+  </section>
+
+  <section>
+    <h2>Settings</h2>
+    <form id="settings" class="form">
+      <label>Event name <input name="title" maxlength="60"></label>
+      <label>Place <input name="where" maxlength="60"></label>
+      <label>Team size to aim for <input name="target" type="number" min="2" max="5"></label>
+      <label>Most people per team <input name="max" type="number" min="2" max="8"></label>
+      <label>Seconds between rounds <input name="roundEvery" type="number" min="5" max="600"></label>
+      <label>Seconds to answer a proposal <input name="confirmSec" type="number" min="1" max="900"></label>
+      <label>Countdown before the first round, seconds <input name="countdownSec" type="number" min="0" max="3600"></label>
+      <label class="wide">Line under the team number <input name="meetHint" maxlength="120"></label>
+      <label class="wide">Meeting points, comma separated, handed to teams in order (empty for none) <input name="spots"></label>
+      <label class="check"><input name="showNames" type="checkbox"> First names on the big screen</label>
+      <label class="check"><input name="bingo" type="checkbox"> Networking bingo on the phones while people wait for the start</label>
+      <label class="wide">Bingo squares, exactly 9, one per line, row by row. {need} becomes the skills that person looks for
+        <textarea name="bingoSquares" rows="9"></textarea></label>
+      <button type="submit" class="b pri">Save settings</button><span class="muted" id="saved"></span>
+    </form>
+  </section>
+
+  <section>
+    <h2>Rehearsal and reset</h2>
+    <div class="acts">
+      <button type="button" class="b" id="demo40">Add 40 rehearsal builders</button>
+      <button type="button" class="b" id="demodrop">Remove rehearsal builders</button>
+      <button type="button" class="b danger" id="reset">Start a clean event</button>
+    </div>
+    <p class="muted">Rehearsal builders answer proposals by themselves, so you can watch a full run. A clean event archives everything on the server and empties the wall.</p>
+  </section>
+
+  <section>
+    <h2>Rounds</h2>
+    <div class="scroll"><table id="rounds"></table></div>
+  </section>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

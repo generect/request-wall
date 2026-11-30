@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Request Wall: the big screen</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="screen.css">
+</head>
+<body class="screen">
+<div class="stage">
+  <div class="bar">
+    <span class="title">Request Wall</span>
+    <span class="where" id="where"></span>
+    <span class="right"><span class="phase red" id="demo" hidden>Rehearsal</span><span class="closes" id="status"></span><span class="phase" id="phase">Check in</span><span class="clock" id="clock" hidden></span></span>
+  </div>
+  <div id="main" class="main"></div>
+  <div class="foot" id="foot" hidden>
+    <div class="ticker" id="ticker"></div>
+    <div class="addyours"><img src="qr.svg" alt="QR code to join"><span class="label">No team yet?<br>Scan and get one</span></div>
+  </div>
+</div>
+<div class="by"><img src="img/generect.svg" alt="Generect"></div>
+<div class="lost" id="lost" hidden>Reconnecting</div>
+<script src="screen.js"></script>
+</body>
+</html>

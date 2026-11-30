@@ -1,0 +1,14 @@
+{
+  "name": "request-wall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Team matching for a hackathon: four questions on a phone, teams of up to five, a big screen, a host page",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/",
+    "sim": "node tools/sim.js 200 5 1",
+    "shoot": "node tools/shoot.js"
+  }
+}

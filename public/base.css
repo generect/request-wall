@@ -1,0 +1,26 @@
+/* Request Wall. Visual language continues Spot the bot (ClawCamp Berlin #2): cream paper, ink, one red,
+   Murs Dark for display, thick borders, hard shadows, square buttons. */
+@font-face { font-family: "Murs Dark"; src: url(fonts/murs-dark.otf); font-display: swap; }
+:root {
+  --cream: #F1EAE0; --paper: #FBF8F3; --ink: #0E0E0E; --soft: #3D3A35; --muted: #5A544C;
+  --red: #EC5134; --red-dark: #B5381F; --line: #D8CFC2; --ok: #1F7A4D; --ok-soft: #DCEBDF;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--cream); color: var(--ink); }
+body { font: 500 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, .display { font-family: "Murs Dark", "Arial Black", Arial, sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1.04; margin: 0; }
+.label { font-family: "Murs Dark", "Arial Black", Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
+.num { font-family: "Murs Dark", "Arial Black", Arial, sans-serif; font-variant-numeric: tabular-nums; }
+button { font: inherit; color: inherit; border: 0; cursor: pointer; border-radius: 0; -webkit-appearance: none; appearance: none; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+
+/* team colours: a number is the identity, the colour helps to spot it across a room */
+.c0 { background: #EC5134; color: #0E0E0E; }
+.c1 { background: #1F7A4D; color: #FBF8F3; }
+.c2 { background: #2B59C3; color: #FBF8F3; }
+.c3 { background: #F2B632; color: #0E0E0E; }
+.c4 { background: #7B3FA0; color: #FBF8F3; }
+.c5 { background: #0E0E0E; color: #F1EAE0; }
+.c6 { background: #E78AB0; color: #0E0E0E; }
+.c7 { background: #12867F; color: #FBF8F3; }
